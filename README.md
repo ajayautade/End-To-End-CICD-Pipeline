@@ -1,4 +1,7 @@
 # DevOps Project
+
+> **Write-up:** [how this project is built, decision by decision](https://ajayautade.com/projects/end-to-end-cicd-pipeline) · **Related:** [GitHub Actions vs Jenkins for a small team: cost, upkeep and when each fits](https://ajayautade.com/blog/github-actions-vs-jenkins-small-team) · [Deploying to ECS Fargate from GitHub Actions, and keeping Terraform out of the way](https://ajayautade.com/blog/ecs-fargate-github-actions-terraform)
+
 This repo is a DevOps portfolio project that demonstrates:
 - A small containerized app (FastAPI)
 - Local Kubernetes deployment using kind + Helm
